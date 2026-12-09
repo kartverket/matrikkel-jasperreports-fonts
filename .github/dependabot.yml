@@ -13,7 +13,7 @@ updates:
       time: "06:00"
       timezone: "Europe/Oslo"
     groups:
-        github-actions-patch-updates:
+      github-actions-patch-updates:
         update-types:
           - "patch"
   - package-ecosystem: "gradle"
@@ -24,6 +24,6 @@ updates:
       time: "06:00"
       timezone: "Europe/Oslo"
     groups:
-        gradle-patch-updates:
+      gradle-patch-updates:
         update-types:
           - "patch"
